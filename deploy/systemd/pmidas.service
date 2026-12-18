@@ -1,0 +1,25 @@
+# Midas para Polymarket: una corrida. Unidad de USUARIO de systemd (sin root).
+#
+# Instalar (lo haces tú, no pmidas):
+#   mkdir -p ~/.config/systemd/user
+#   cp deploy/systemd/pmidas.service deploy/systemd/pmidas.timer ~/.config/systemd/user/
+#   (ajusta abajo la ruta del proyecto si no es ~/Cynvest/03_Projects/17_Polymarket-Midas)
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now pmidas.timer
+#   loginctl enable-linger "$USER"      # para que corra aunque no hayas iniciado sesión
+#
+# Ver:      systemctl --user list-timers pmidas.timer ; journalctl --user -u pmidas -n 50
+# Parar:    systemctl --user disable --now pmidas.timer
+#
+# Modo: "paper" abajo. Para dinero real cambia "paper" por "live" (run.sh pone PMIDAS_LIVE=1
+# solo para ese proceso). No lo hagas sin semanas en paper y una orden mínima puesta a mano.
+
+[Unit]
+Description=Midas para Polymarket: una corrida (pmidas run)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Cynvest/03_Projects/17_Polymarket-Midas
+ExecStart=/usr/bin/env bash %h/Cynvest/03_Projects/17_Polymarket-Midas/deploy/run.sh paper
+TimeoutStartSec=25min
+Nice=5

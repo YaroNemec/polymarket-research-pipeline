@@ -1,0 +1,22 @@
+# Midas para Polymarket: una pasada del diario de oráculos. Unidad de USUARIO de systemd (sin root).
+# No opera: solo escribe pronósticos y resultados en state/oracle_journal.sqlite.
+#
+# Instalar (lo haces tú, no pmidas):
+#   mkdir -p ~/.config/systemd/user
+#   cp deploy/systemd/pmidas-oraculos.service deploy/systemd/pmidas-oraculos.timer ~/.config/systemd/user/
+#   (ajusta abajo la ruta del proyecto si no es ~/Cynvest/03_Projects/17_Polymarket-Midas)
+#   systemctl --user daemon-reload
+#   systemctl --user enable --now pmidas-oraculos.timer
+#
+# Ver:      systemctl --user list-timers pmidas-oraculos.timer ; journalctl --user -u pmidas-oraculos -n 50
+# Parar:    systemctl --user disable --now pmidas-oraculos.timer
+
+[Unit]
+Description=Midas para Polymarket: diario de oráculos (no opera)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Cynvest/03_Projects/17_Polymarket-Midas
+ExecStart=/usr/bin/env bash %h/Cynvest/03_Projects/17_Polymarket-Midas/deploy/oracles.sh 7
+TimeoutStartSec=55min
+Nice=10

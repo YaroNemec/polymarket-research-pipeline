@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
+   "holders": [
+    {
+     "proxy_wallet": "0x2c649b504168c5414277f23135fb9ce36df72099",
+     "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
+     "pseudonym": "Common-Airbus",
+     "amount": 685996.503776,
+     "display_username_public": true,
+     "outcome_index": 0,
+     "name": "rollsrolls",
+     "verified": false
+    },
+    {
+     "proxy_wallet": "0x6806d2ab8efb9c41baa28c72e44fdfc4b3293a05",
+     "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
+     "pseudonym": "Icky-Puma",
+     "amount": 650970.856092,
+     "display_username_public": true,
+     "outcome_index": 0,
+     "name": "Aurelian9",
+     "verified": false
+    }
+   ]
+  },
+  {
+   "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
+   "holders": [
+    {
+     "proxy_wallet": "0xed107a85a4585a381e48c7f7ca4144909e7dd2e5",
+     "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
+     "pseudonym": "Flashy-Label",
+     "amount": 426271.738905,
+     "display_username_public": true,
+     "outcome_index": 1,
+     "name": "elmcap2",
+     "verified": false
+    },
+    {
+     "proxy_wallet": "0xfaf98181c44636998a194aa7660bcae1b977f4c4",
+     "token_id": "25659310674993675562345759665114759892400026242514633218387667107987341231962",
+     "pseudonym": "Impassioned-Prohibition",
+     "amount": 333978.896038,
+     "display_username_public": true,
+     "outcome_index": 1,
+     "name": "onekey02",
+     "verified": false
+    }
+   ]
+  }
+ ],
+ "pagination": {
+  "limit": 2,
+  "offset": 0,
+  "has_more": true,
+  "next_cursor": "eyJkYXRhIjp7InR5cGUiOiJob2xkZXJzIiwicGFyYW1zIjp7ImwiOjIsIm8iOjJ9fSwic2lnIjoiMzRkMDFlYzU0ZjdlZmRhMjdmZTE4ZDZmNjZjZmU0OTAifQ"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "data": [
+  {
+   "condition_id": "0x01b40ede76aa171c8a3eabdd8d40f17662000000000000000000000000000000",
+   "status": "resolved",
+   "extended_review": false,
+   "was_disputed": false,
+   "new_version_q": false,
+   "transaction_hash": "",
+   "log_index": "",
+   "last_update_timestamp": "2026-10-13T21:35:55Z",
+   "market_type": "BINARY",
+   "payouts": [
+    1000000,
+    0
+   ],
+   "resolution_source": "reported",
+   "reporter": "CHAINLINK",
+   "was_arbitrated": false,
+   "resolved_block": 95481362,
+   "resolved_at": "2026-10-13T21:35:55Z"
+  },
+  {
+   "question_id": "0x63d2c079c87517c05507f7e194cb861e72b0a7640d0507409f98819e1ab77f71",
+   "condition_id": "0x68c8641a89ffa9cd42c09216f63ed188b42302103edfa691c3f70fc55e7fc195",
+   "status": "resolved",
+   "extended_review": false,
+   "was_disputed": false,
+   "new_version_q": true,
+   "proposed_price": "0",
+   "reproposed_price": "69",
+   "price": "0",
+   "transaction_hash": "0x3a819867b0de6a4cec0b47fffa81967ce201470507be1b79c4d73d7a25c5ae76",
+   "log_index": "173",
+   "last_update_timestamp": "1745037478"
+  }
+ ]
+}

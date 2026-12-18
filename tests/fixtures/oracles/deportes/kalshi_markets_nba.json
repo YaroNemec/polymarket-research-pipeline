@@ -1,0 +1,29 @@
+{
+ "cursor": "",
+ "markets": [
+  {
+   "ticker": "KXNBAGAME-26DEC11SASBOS-SAS",
+   "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+   "yes_sub_title": "San Antonio",
+   "no_sub_title": "San Antonio",
+   "rules_primary": "If San Antonio wins the San Antonio vs Boston Pro Basketball game originally scheduled for Dec 11, 2026, then the market resolves to Yes.",
+   "close_time": "2026-12-12T03:37:54Z",
+   "result": "no",
+   "status": "finalized",
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "1.0000"
+  },
+  {
+   "ticker": "KXNBAGAME-26DEC11SASBOS-BOS",
+   "event_ticker": "KXNBAGAME-26DEC11SASBOS",
+   "yes_sub_title": "Boston",
+   "no_sub_title": "Boston",
+   "rules_primary": "If Boston wins the San Antonio vs Boston Pro Basketball game originally scheduled for Dec 11, 2026, then the market resolves to Yes.",
+   "close_time": "2026-12-12T03:37:54Z",
+   "result": "yes",
+   "status": "finalized",
+   "yes_bid_dollars": "0.0000",
+   "yes_ask_dollars": "1.0000"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "slug": "donald-trump-of-truth-social-posts-november-6-november-13-2026",
+  "description": "This market will resolve according to the number of times Donald Trump (@realDonaldTrump), posts on Truth Social between November 6, 12:00 PM ET and November 13, 2026, 12:00 PM ET.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies which are recorded on the main feed will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nThe resolution source for this market is the \"Post Counter\" figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, Truth Social itself may be used as a secondary resolution source.",
+  "markets": [
+   {
+    "question": "Will Donald Trump post 0-19 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 20-39 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 40-59 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 60-79 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 80-99 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 100-119 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 120-139 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 140-159 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 160-179 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 180-199 Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   },
+   {
+    "question": "Will Donald Trump post 200+ Truth Social posts from November 6 to November 13, 2026?",
+    "endDate": "2026-11-13T17:00:00Z"
+   }
+  ]
+ },
+ {
+  "slug": "elon-musk-of-tweets-october-2026",
+  "description": "This market will resolve according to the number of times Elon Musk (@elonmusk), posts on X during the month of October 2026.\n\nFor the purposes of this market, only main feed posts, quote posts and reposts will count.\n\nReplies will NOT count towards the total - however, replies on the main feed such as https://x.com/elonmusk/status/1786073478711353576 will be counted by the tracker.\n\nDeleted posts will count as long as they remain available long enough to be captured by the tracker (~5 minutes).\n\nCommunity reposts which are not counted by the tracker not count toward the total.\n\nThe resolution source for this market is the 'Post Counter' figure for posts found at https://xtracker.polymarket.com. Individual posts can be viewed by clicking \"Export Data\". If the tracker does not update correctly in accordance with the rules, X itself may be used as a secondary resolution source.",
+  "markets": [
+   {
+    "question": "Will Elon Musk post 0-19 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 20-39 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 40-59 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 60-79 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 80-99 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 100-119 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 120-139 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 140-159 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 160-179 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 180-199 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 200-219 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 220-239 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 240-259 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 260-279 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 280-299 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 300-319 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 320-339 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 340-359 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 360-379 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 380-399 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 400-419 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 420-439 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 440-459 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 460-479 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 480-499 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 500-519 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 520-539 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 540-559 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 560-579 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 580-599 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 600-619 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 620-639 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 640-659 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 660-679 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 680-699 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 700-719 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 720-739 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 740-759 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 760-779 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 780-799 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 800-839 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 840-879 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 880-919 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 920-959 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 960-999 tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   },
+   {
+    "question": "Will Elon Musk post 1000+ tweets in October 2026?",
+    "endDate": "2026-11-01T04:00:00Z"
+   }
+  ]
+ }
+]

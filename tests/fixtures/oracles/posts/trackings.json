@@ -1,0 +1,38 @@
+{
+ "success": true,
+ "data": [
+  {
+   "title": "Elon Musk # tweets in December 2026?",
+   "startDate": "2026-12-01T05:00:00.000Z",
+   "endDate": "2027-01-01T04:59:59.000Z",
+   "marketLink": "https://polymarket.com/event/elon-musk-of-tweets-december-2026",
+   "isActive": true,
+   "user": {
+    "handle": "elonmusk",
+    "platform": "X"
+   }
+  },
+  {
+   "title": "Elon Musk # tweets December 15 - December 22, 2026?",
+   "startDate": "2026-12-15T17:00:00.000Z",
+   "endDate": "2026-12-22T16:59:59.000Z",
+   "marketLink": "https://polymarket.com/event/elon-musk-of-tweets-december-15-december-22-2026",
+   "isActive": true,
+   "user": {
+    "handle": "elonmusk",
+    "platform": "X"
+   }
+  },
+  {
+   "title": "Donald Trump # Truth Social posts December 15 - December 22, 2026?",
+   "startDate": "2026-12-15T17:00:00.000Z",
+   "endDate": "2026-12-22T16:59:59.000Z",
+   "marketLink": "https://polymarket.com/event/donald-trump-of-truth-social-posts-december-15-december-22-2026",
+   "isActive": true,
+   "user": {
+    "handle": "realDonaldTrump",
+    "platform": "TRUTH_SOCIAL"
+   }
+  }
+ ]
+}

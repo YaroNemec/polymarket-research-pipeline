@@ -1,0 +1,61 @@
+{
+ "success": true,
+ "data": [
+  {
+   "id": "cmxk4kpti00pplb0858hyxqxw",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131660054185103361",
+   "content": "Kiko is great",
+   "createdAt": "2026-12-12T07:58:55.000Z",
+   "importedAt": "2026-12-12T08:00:35.766Z"
+  },
+  {
+   "id": "cmxk4krrl00qrlb085v9yh7u8",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131659706481742137",
+   "content": "Tesla FSD Supervisad",
+   "createdAt": "2026-12-12T07:57:33.000Z",
+   "importedAt": "2026-12-12T08:00:38.284Z"
+  },
+  {
+   "id": "cmxk4kpti00pqlb086diiwgto",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131659360837529719",
+   "content": "Yes",
+   "createdAt": "2026-12-12T07:56:10.000Z",
+   "importedAt": "2026-12-12T08:00:35.766Z"
+  },
+  {
+   "id": "cmxk47urt00nilb086iqhqob5",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131656707440820391",
+   "content": "Cursor is now Grok B",
+   "createdAt": "2026-12-12T07:45:37.000Z",
+   "importedAt": "2026-12-12T07:50:35.646Z"
+  },
+  {
+   "id": "cmxk41dtl00h7lb08z5ht64mx",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131656444990640444",
+   "content": "Tesla Reality View i",
+   "createdAt": "2026-12-12T07:44:35.000Z",
+   "importedAt": "2026-12-12T07:45:33.754Z"
+  },
+  {
+   "id": "cmxk41fmk00i9lb08xp27b09y",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2131655729777905759",
+   "content": "🚨 80 year old mom ju",
+   "createdAt": "2026-12-12T07:41:44.000Z",
+   "importedAt": "2026-12-12T07:45:36.065Z"
+  },
+  {
+   "id": "cmxcxyhzx003bjn0787x68ohr",
+   "userId": "c4e2a911-36ec-4453-8a39-1edb5e6b2969",
+   "platformId": "2129719145511965159",
+   "content": "Hugging Face CEO Cle",
+   "createdAt": "2026-12-06T23:26:27.000Z",
+   "importedAt": "2026-12-07T07:20:58.267Z"
+  }
+ ]
+}

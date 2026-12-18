@@ -1,0 +1,161 @@
+{
+ "count": 1,
+ "items": [
+  {
+   "provider": {
+    "id": "100",
+    "name": "DraftKings",
+    "$ref": "http://x"
+   },
+   "details": "DEN -12.5",
+   "overUnder": 235.5,
+   "spread": 12.5,
+   "awayTeamOdds": {
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -650,
+    "spreadOdds": -105.0,
+    "open": {
+     "favorite": true,
+     "pointSpread": {
+      "alternateDisplayValue": "-10.5",
+      "american": "-10.5"
+     },
+     "spread": {
+      "value": 1.86,
+      "displayValue": "20/23",
+      "alternateDisplayValue": "-115",
+      "decimal": 1.86,
+      "fraction": "20/23",
+      "american": "-115"
+     },
+     "moneyLine": {
+      "value": 1.17,
+      "displayValue": "25/139",
+      "alternateDisplayValue": "-556",
+      "decimal": 1.17,
+      "fraction": "25/139",
+      "american": "-556"
+     }
+    },
+    "close": {
+     "pointSpread": {
+      "alternateDisplayValue": "-12.5",
+      "american": "-12.5"
+     },
+     "spread": {
+      "value": 1.95,
+      "displayValue": "20/21",
+      "alternateDisplayValue": "-105",
+      "decimal": 1.95,
+      "fraction": "20/21",
+      "american": "-105"
+     },
+     "moneyLine": {
+      "value": 1.15,
+      "displayValue": "2/13",
+      "alternateDisplayValue": "-650",
+      "decimal": 1.15,
+      "fraction": "2/13",
+      "american": "-650"
+     }
+    },
+    "current": {
+     "pointSpread": {
+      "alternateDisplayValue": "-12.5",
+      "american": "-12.5"
+     },
+     "spread": {
+      "value": 1.95,
+      "displayValue": "20/21",
+      "alternateDisplayValue": "-105",
+      "decimal": 1.95,
+      "fraction": "20/21",
+      "american": "-105"
+     },
+     "moneyLine": {
+      "value": 1.15,
+      "displayValue": "2/13",
+      "alternateDisplayValue": "-650",
+      "decimal": 1.15,
+      "fraction": "2/13",
+      "american": "-650"
+     }
+    }
+   },
+   "homeTeamOdds": {
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 470,
+    "spreadOdds": -115.0,
+    "open": {
+     "favorite": false,
+     "pointSpread": {
+      "alternateDisplayValue": "+10.5",
+      "american": "+10.5"
+     },
+     "spread": {
+      "value": 1.95,
+      "displayValue": "20/21",
+      "alternateDisplayValue": "-105",
+      "decimal": 1.95,
+      "fraction": "20/21",
+      "american": "-105"
+     },
+     "moneyLine": {
+      "value": 5.17,
+      "displayValue": "417/100",
+      "alternateDisplayValue": "+417",
+      "decimal": 5.17,
+      "fraction": "417/100",
+      "american": "+417"
+     }
+    },
+    "close": {
+     "pointSpread": {
+      "alternateDisplayValue": "+12.5",
+      "american": "+12.5"
+     },
+     "spread": {
+      "value": 1.86,
+      "displayValue": "20/23",
+      "alternateDisplayValue": "-115",
+      "decimal": 1.86,
+      "fraction": "20/23",
+      "american": "-115"
+     },
+     "moneyLine": {
+      "value": 5.7,
+      "displayValue": "47/10",
+      "alternateDisplayValue": "+470",
+      "decimal": 5.7,
+      "fraction": "47/10",
+      "american": "+470"
+     }
+    },
+    "current": {
+     "pointSpread": {
+      "alternateDisplayValue": "+12.5",
+      "american": "+12.5"
+     },
+     "spread": {
+      "value": 1.86,
+      "displayValue": "20/23",
+      "alternateDisplayValue": "-115",
+      "decimal": 1.86,
+      "fraction": "20/23",
+      "american": "-115"
+     },
+     "moneyLine": {
+      "value": 5.7,
+      "displayValue": "47/10",
+      "alternateDisplayValue": "+470",
+      "decimal": 5.7,
+      "fraction": "47/10",
+      "american": "+470"
+     }
+    }
+   }
+  }
+ ]
+}

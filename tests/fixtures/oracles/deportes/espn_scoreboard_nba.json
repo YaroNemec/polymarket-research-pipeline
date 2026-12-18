@@ -1,0 +1,96 @@
+{
+ "events": [
+  {
+   "id": "401909980",
+   "date": "2026-11-15T00:00Z",
+   "name": "Denver Nuggets at New Orleans Pelicans",
+   "competitions": [
+    {
+     "date": "2026-11-15T00:00Z",
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": false,
+       "score": "108",
+       "team": {
+        "id": "3",
+        "abbreviation": "NO",
+        "displayName": "New Orleans Pelicans",
+        "shortDisplayName": "Pelicans",
+        "location": "New Orleans",
+        "name": "Pelicans"
+       }
+      },
+      {
+       "homeAway": "away",
+       "winner": true,
+       "score": "116",
+       "team": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "displayName": "Denver Nuggets",
+        "shortDisplayName": "Nuggets",
+        "location": "Denver",
+        "name": "Nuggets"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FINAL",
+       "completed": true
+      }
+     },
+     "odds": []
+    }
+   ]
+  },
+  {
+   "id": "401909981",
+   "date": "2026-11-15T00:30Z",
+   "name": "Dallas Mavericks at Cleveland Cavaliers",
+   "competitions": [
+    {
+     "date": "2026-11-15T00:30Z",
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": true,
+       "score": "127",
+       "team": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "displayName": "Cleveland Cavaliers",
+        "shortDisplayName": "Cavaliers",
+        "location": "Cleveland",
+        "name": "Cavaliers"
+       }
+      },
+      {
+       "homeAway": "away",
+       "winner": false,
+       "score": "117",
+       "team": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "displayName": "Dallas Mavericks",
+        "shortDisplayName": "Mavericks",
+        "location": "Dallas",
+        "name": "Mavericks"
+       }
+      }
+     ],
+     "status": {
+      "type": {
+       "name": "STATUS_FINAL",
+       "completed": true
+      }
+     },
+     "odds": []
+    }
+   ]
+  }
+ ]
+}

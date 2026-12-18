@@ -1,0 +1,52 @@
+{
+ "data": [
+  {
+   "proxy_wallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+   "side": "BUY",
+   "token_id": "62467806598143189265573444239316761660699342259897174706670402593499902713936",
+   "condition_id": "0xa5c0fcd33c5a5cfdf54f9f5e62f562f4ee5fe7d6969a6ff40a1c54720b31bb06",
+   "size": 12.5,
+   "price": 0.6,
+   "timestamp": 1787735869,
+   "title": "Spread: Everton FC (-1.5)",
+   "slug": "efl-pne-eve-2026-08-26-spread-away-1pt5",
+   "icon": "",
+   "event_slug": "efl-pne-eve-2026-08-26-more-markets",
+   "outcome": "Preston North End FC",
+   "outcome_index": 1,
+   "name": "swisstony",
+   "pseudonym": "Frail-Possible",
+   "bio": "",
+   "profile_image": "",
+   "profile_image_optimized": "",
+   "transaction_hash": "0xd597425358868f384612509547e568bc1b9d50add1fa658ff996a4d3bb97366f"
+  },
+  {
+   "proxy_wallet": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+   "side": "BUY",
+   "token_id": "94362420319374005423186677508133375111177341623484264811493476603459562196897",
+   "condition_id": "0xd5c5ee4550befc8a02ff014267244cb2d34325537d9279e22a324df256249f0c",
+   "size": 100.0,
+   "price": 0.92,
+   "timestamp": 1787735862,
+   "title": "ITF W50 Kursumlijska Banja Women: Lea Boskovic vs Tahlia Kokkinis",
+   "slug": "itf-boskovi-kokkini-2026-08-26",
+   "icon": "",
+   "event_slug": "itf-boskovi-kokkini-2026-08-26",
+   "outcome": "Lea Boskovic",
+   "outcome_index": 0,
+   "name": "swisstony",
+   "pseudonym": "Frail-Possible",
+   "bio": "",
+   "profile_image": "",
+   "profile_image_optimized": "",
+   "transaction_hash": "0x9c3038526361a5d67e9409d355672c3b005f4fcbdfa28861f7d5427a1a1146c8"
+  }
+ ],
+ "pagination": {
+  "limit": 2,
+  "offset": 0,
+  "has_more": true,
+  "next_cursor": "eyJkYXRhIjp7InR5cGUiOiJ0cmFkZXMiLCJwYXJhbXMiOnsibCI6MiwidHMiOjE3ODc3MzU4NjIsInNxIjoiOTI2ODcyMjMwMDA2OTA4NDIwIiwiZCI6MiwidSI6IjB4MjA0ZjcyZjM1MzI2ZGI5MzIxNThjYmE2YWRmZjBiOWExZGE5NWUxNCJ9fSwic2lnIjoiYWQ2ZTMxZTk2NDkyYTNhMDFmN2MwYTQ1NDgwMGRiNGQifQ"
+ }
+}

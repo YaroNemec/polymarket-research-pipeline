@@ -1,0 +1,72 @@
+[
+ {
+  "event_slug": "bitcoin-above-on-december-11-2026",
+  "question": "Will the price of Bitcoin be above $40,000 on December 11?",
+  "endDate": "2026-12-11T17:00:00Z",
+  "startDate": "2026-12-04T17:00:17Z",
+  "description": "This market will resolve to \"Yes\" if the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title has a final \"Close\" price higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1m\" and \"Candles\" selected on the top bar."
+ },
+ {
+  "event_slug": "bitcoin-price-on-december-11-2026",
+  "question": "Will the price of Bitcoin be between $42,000 and $44,000 on December 11?",
+  "endDate": "2026-12-11T17:00:00Z",
+  "startDate": "2026-12-04T17:01:13Z",
+  "description": "This market will resolve according to the final \"Close\" price of the Binance 1 minute candle for BTC/USDT closing at 12:00 in the ET timezone (noon) on the date specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/BTC_USDT with \"1m\" and \"Candles\" selected on the top bar.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket."
+ },
+ {
+  "event_slug": "what-price-will-bitcoin-hit-on-december-11-2026",
+  "question": "Will Bitcoin reach $54,000 on December 11?",
+  "endDate": "2026-12-12T05:00:00Z",
+  "startDate": "2026-12-11T05:00:16Z",
+  "description": "This market will immediately resolve to \"Yes\" if any Binance 1-minute candle for Bitcoin (BTC/USDT) on the date specified in the title, between 12:00 AM ET and 11:59 PM ET has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" candles selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-bitcoin-hit-december-7-13-2026",
+  "question": "Will Bitcoin reach $62,000 December 7-13?",
+  "endDate": "2026-12-14T05:00:00Z",
+  "startDate": "2026-12-07T05:00:13Z",
+  "description": "This market will immediately resolve to \"Yes\" if any Binance 1-minute candle for BTC/USDT during the date range specified in the title (from 12:00 AM ET on the first date to 11:59 PM ET on the last) has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the BTC/USDT \"High\" prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" candles selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-bitcoin-hit-in-may-2026",
+  "question": "Will Bitcoin reach $150,000 in May?",
+  "endDate": "2026-06-01T04:00:00Z",
+  "startDate": "2026-05-01T14:39:47.720312Z",
+  "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the BTC/USDT High prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-bitcoin-hit-before-2027",
+  "question": "Will Bitcoin dip to $60,000 by December 31, 2026?",
+  "endDate": "2027-01-01T05:00:00Z",
+  "startDate": "2025-11-24T19:07:12.848Z",
+  "description": "This market will resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT from the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No\". Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-hyperliquid-hit-in-february",
+  "question": "Will Hyperliquid reach $56 in February?",
+  "endDate": "2026-03-01T05:00:00Z",
+  "startDate": "2026-02-02T21:41:24.385499Z",
+  "description": "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for HYPEUSDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last) has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the HYPEUSDT High prices available at https://www.binance.com/en/futures/HYPEUSDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-sui-hit-in-2026",
+  "question": "Will Sui reach $3.00 before 2027?",
+  "endDate": "2027-01-01T05:00:00Z",
+  "startDate": "2026-05-14T20:19:47.076144Z",
+  "description": "This market will immediately resolve to “Yes” if any Bybit 1-minute candle for Sui (SUI/USDT) between the creation of this market and December 31, 2026, 23:59 ET has a final “High” price equal to or greater than the price specified in the title. Otherwise, the market will resolve to “No.”\n\nThe resolution source for this market is Bybit, specifically the SUI/USDT “High” prices available at:\nhttps://www.bybit.com/en/trade/spot/SUI/USDT\nwith the chart set to “1m” (one-minute candles) on the top bar.\n\nOnly the Bybit SUI/USDT price feed will be used.\nPrices from other exchanges, trading pairs, or spot markets will not be considered."
+ },
+ {
+  "event_slug": "what-price-will-bnb-hit-before-2027",
+  "question": "Will BNB reach $1800 by December 31, 2026?",
+  "endDate": "2027-01-01T05:00:00Z",
+  "startDate": "2026-08-25T04:05:28Z",
+  "description": "This market will resolve to “Yes” if any Binance 1-minute candle for BNB (BNB/USDT) from the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final \"High\" or \"Low\" price equal to or beyond (above for ↑ High Prices, below for ↓ Low Prices) the listed price. Otherwise, this market will resolve to \"No”. Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the BNB/USDT “High” and “Low” prices available at:\nhttps://www.binance.com/en/trade/BNB_USDT with the chart settings on “1m” (one-minute candles) selected on the top bar."
+ },
+ {
+  "event_slug": "what-price-will-bitcoin-hit-september-14-20-2026",
+  "question": "Will Bitcoin dip to $80,000 September 14-20?",
+  "endDate": "2026-09-21T04:00:00Z",
+  "startDate": "2026-09-18T16:57:12Z",
+  "description": "This market will resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT from the creation of this market through 11:59 PM ET on the last day of the date range specified in the title has a final Low price equal to or lower than the price specified in the title. Otherwise, this market will resolve to \"No\". Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the BTC/USDT Low prices available at https://www.binance.com/en/trade/BTC_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar."
+ }
+]

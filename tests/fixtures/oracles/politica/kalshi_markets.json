@@ -1,0 +1,87 @@
+{
+ "fed": [
+  {
+   "ticker": "KXFEDDECISION-25DEC-H26",
+   "event_ticker": "KXFEDDECISION-25DEC",
+   "yes_sub_title": "Hike >25bps",
+   "close_time": "2025-12-10T18:59:00Z",
+   "open_time": "2025-08-05T14:00:00Z",
+   "result": "no",
+   "rules_primary": "If the Federal Reserve does a Hike of >25bps on December 10, 2025, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFEDDECISION-25DEC-H25",
+   "event_ticker": "KXFEDDECISION-25DEC",
+   "yes_sub_title": "Hike 25bps",
+   "close_time": "2025-12-10T18:59:00Z",
+   "open_time": "2025-08-05T14:00:00Z",
+   "result": "no",
+   "rules_primary": "If the Federal Reserve does a Hike of 25bps on December 10, 2025, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFEDDECISION-25DEC-H0",
+   "event_ticker": "KXFEDDECISION-25DEC",
+   "yes_sub_title": "Fed maintains rate",
+   "close_time": "2025-12-10T18:59:00Z",
+   "open_time": "2025-08-05T14:00:00Z",
+   "result": "no",
+   "rules_primary": "If the Federal Reserve does a Hike of 0bps on December 10, 2025, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFEDDECISION-25DEC-C25",
+   "event_ticker": "KXFEDDECISION-25DEC",
+   "yes_sub_title": "Cut 25bps",
+   "close_time": "2025-12-10T18:59:00Z",
+   "open_time": "2025-08-05T14:00:00Z",
+   "result": "yes",
+   "rules_primary": "If the Federal Reserve does a Cut of 25bps on December 10, 2025, then the market resolves to Yes."
+  },
+  {
+   "ticker": "KXFEDDECISION-25DEC-C26",
+   "event_ticker": "KXFEDDECISION-25DEC",
+   "yes_sub_title": "Cut >25bps",
+   "close_time": "2025-12-10T18:59:00Z",
+   "open_time": "2025-08-05T14:00:00Z",
+   "result": "no",
+   "rules_primary": "If the Federal Reserve does a Cut of >25bps on December 10, 2025, then the market resolves to Yes."
+  }
+ ],
+ "senate_tx": [
+  {
+   "ticker": "SENATETX-26-D",
+   "event_ticker": "SENATETX-26",
+   "yes_sub_title": "James Talarico",
+   "close_time": "2026-11-04T04:05:16Z",
+   "open_time": "2024-12-03T15:00:00Z",
+   "result": "yes",
+   "rules_primary": "If a representative of the Democratic party is sworn in as a Senator of Texas for the term beginning in 2027, then the market resolves to Yes."
+  },
+  {
+   "ticker": "SENATETX-26-R",
+   "event_ticker": "SENATETX-26",
+   "yes_sub_title": "Ken Paxton",
+   "close_time": "2026-11-04T04:05:16Z",
+   "open_time": "2024-12-03T15:00:00Z",
+   "result": "no",
+   "rules_primary": "If a representative of the Republican party is sworn in as a Senator of Texas for the term beginning in 2027, then the market resolves to Yes."
+  },
+  {
+   "ticker": "SENATETX-24-R",
+   "event_ticker": "SENATETX-24",
+   "yes_sub_title": "Ted Cruz",
+   "close_time": "2025-01-03T20:20:07.615096Z",
+   "open_time": "2024-10-07T12:15:00Z",
+   "result": "yes",
+   "rules_primary": "If Ted Cruz or another representative of the Republican party is sworn in as a Senator of Texas for the term beginning in 2025, then the market resolves to Yes."
+  },
+  {
+   "ticker": "SENATETX-24-D",
+   "event_ticker": "SENATETX-24",
+   "yes_sub_title": "Colin Allred",
+   "close_time": "2025-01-03T20:20:07.615096Z",
+   "open_time": "2024-10-07T12:15:00Z",
+   "result": "no",
+   "rules_primary": "If Colin Allred or another representative of the Democratic party is sworn in as a Senator of Texas for the term beginning in 2025, then the market resolves to Yes."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+[project]
+name = "pmidas"
+version = "0.1.0"
+description = "Midas for Polymarket: a guarded trading system plus a market and strategy explorer"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28",              # HTTP for the public APIs (Gamma, CLOB, Data API v2)
+    "truststore>=0.10",         # use the OS certificate store (networks that inspect HTTPS)
+    "python-dotenv>=1.0",       # .env with keys and SAFETY_* caps
+    "filelock>=3.16",           # one run at a time, on Windows and Linux
+    "polymarket-client>=0.23",  # official unified SDK; only the live broker imports it
+    "duckdb>=1.2",              # explorer store
+    "pyarrow>=19",
+    "pandas>=2.2",
+    "numpy>=2.1",
+    "scipy>=1.14",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[project.scripts]
+pmidas = "pmidas.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pmidas"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["network: hits real public APIs (deselected by default; run with -m network)"]
+addopts = "-m 'not network'"

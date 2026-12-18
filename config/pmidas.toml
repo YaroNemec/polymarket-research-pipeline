@@ -1,0 +1,116 @@
+# =============================================================================================
+#  Midas para Polymarket: estrategias y parámetros. Sin secretos (esos van en .env).
+#  Cada opción tiene su valor por defecto en el código; aquí están escritas para que se vean.
+# =============================================================================================
+
+# --- Guardas que no son montos (los topes en dólares están en .env, SAFETY_*) -----------------
+[risk]
+# Un libro de órdenes más viejo que esto se considera dato viejo: no se opera ese token.
+max_book_age_s = 120
+# No se compra en mercados que terminan (o cuyo partido empieza) antes de estos minutos.
+min_minutes_to_close = 30
+# Si el reloj de Polymarket y el de esta máquina difieren más que esto, no se opera.
+max_clock_skew_s = 300
+
+# --- Cómo se ponen las órdenes -----------------------------------------------------------------
+[planner]
+# "improve": un tick mejor que la mejor oferta (más chances de llenarse); "join": en la mejor oferta.
+price_policy = "improve"
+# Una orden abierta se conserva (y conserva su lugar en la fila) si está a N ticks o menos del precio buscado.
+reprice_ticks = 1
+# 0 = las órdenes viven hasta que se llenan o se cancelan (GTC). Más de 0 = vencen a los N minutos (GTD, mínimo 5).
+order_ttl_minutes = 0
+# true = solo órdenes maker (post-only): sin comisión y sin carreras de velocidad. Déjalo en true.
+post_only = true
+
+# --- Cuenta de papel (y cuenta virtual del dry-run sin banderas) --------------------------------
+[paper]
+initial_cash_usd = 1000
+
+# --- pmidas loop ----------------------------------------------------------------------------
+[loop]
+every = "15m"
+
+# --- Datos públicos -------------------------------------------------------------------------
+[data]
+# Filtros del universo de mercados, aplicados por el servidor (0 = sin filtro). Hay unos 80.000
+# mercados abiertos y listarlos todos tarda minutos: con un piso, cada corrida tarda segundos.
+min_volume_usd = 10000
+min_liquidity_usd = 1000
+# Cuánto reutiliza "pmidas loop" el universo ya listado, en segundos.
+universe_ttl_s = 300
+
+# --- Reconciliación ---------------------------------------------------------------------------
+[reconcile]
+# Órdenes abiertas que pmidas no colocó (manuales u otra instancia): por ahora solo se informan.
+cancel_orphans = false
+
+# --- Tronco: cuánto comprar de cada señal ------------------------------------------------------
+[trunk]
+name = "kelly"
+# Fracción de Kelly. 0.25 = un cuarto de Kelly: crece casi igual con mucha menos volatilidad.
+kelly_fraction = 0.25
+# Comisión que se asume al calcular el precio máximo de compra: "maker" (post-only, sin comisión) o "taker".
+fees = "maker"
+# Se vende todo cuando el bid supera al valor justo en al menos esto (dólares por acción).
+exit_edge = 0.01
+
+# --- Hojas (estrategias). Una tabla por hoja: [leaves.<nombre>] --------------------------------
+# enabled    = si corre o no
+# budget_usd = capital que la hoja puede comprometer (recortado por SAFETY_MAX_TOTAL_USD)
+# el resto   = parámetros propios de la hoja
+
+[leaves.demo_near_certainty]
+# HOJA DE DEMOSTRACIÓN, NO VALIDADA: sirve para probar el circuito en dry y paper, no para ganar.
+# Su "valor justo" es una suposición (assumed_fair), no una probabilidad medida.
+# En modo live el sistema la rechaza solo (VALIDATED = False en su código).
+enabled = true
+budget_usd = 200
+# Compra resultados cuyo ask está entre min_price y max_price...
+min_price = 0.90
+max_price = 0.98
+# ...suponiendo que ganan con esta probabilidad (HIPÓTESIS SIN PROBAR: pregunta 3 del explorador)...
+assumed_fair = 0.97
+# ...si la ventaja neta al ask (con comisión taker) es al menos esto.
+min_edge = 0.02
+# Confianza 0..1: escala el tamaño de Kelly.
+confidence = 0.5
+# Solo mercados que terminan entre estas horas desde ahora.
+min_hours_to_close = 1
+max_hours_to_close = 72
+min_volume_usd = 10000
+min_liquidity_usd = 1000
+# Cuántos mercados mirar por corrida (cada uno es un libro que se baja).
+max_markets = 40
+# Los mercados neg-risk de CTF necesitan aprobaciones extra para operar en real.
+include_neg_risk = false
+# En deportes las órdenes se cancelan solas al empezar el partido.
+exclude_categories = ["sports"]
+# Cuánto vale la opinión de la hoja antes de quedar vieja.
+signal_ttl_minutes = 60
+
+[leaves.oracle_edge]
+# HOJA DE ORÁCULOS, NO VALIDADA (docs/ORACULOS.md). Opera donde un oráculo de confianza no está de
+# acuerdo con el mercado. Lee los pronósticos frescos del diario (state/oracle_journal.sqlite), que
+# escriben `pmidas oracle pronosticar` (oráculos con datos) y `pmidas oracle juicio` (los tuyos).
+# Apagada: encenderla y elegir oráculos es decisión tuya, después de mirar `pmidas oracle puntaje`.
+enabled = false
+budget_usd = 50
+# Oráculos en los que se confía, por nombre (`pmidas oracle lista`). Vacío = ninguna señal.
+# "humano" son tus juicios.
+oracles = []
+# Precio justo = precio del mercado + weight × (oráculo − mercado). El backtest mide este peso.
+weight = 0.5
+# Ventaja mínima por acción, después de comisiones.
+min_edge = 0.05
+# Pronósticos más viejos que esto no cuentan.
+max_age_hours = 12
+# Nada en las últimas horas (es un juego de velocidad) ni a más de tantos días.
+min_hours_to_end = 2
+max_days_to_end = 60
+# Si oráculo y mercado difieren más que esto, se supone un error de datos y se omite.
+max_disagreement = 0.35
+confidence = 0.5
+# Clima y fútbol son sets neg-risk: necesitan aprobaciones extra para operar en real.
+include_neg_risk = false
+signal_ttl_minutes = 180

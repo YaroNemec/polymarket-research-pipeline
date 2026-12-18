@@ -1,0 +1,15 @@
+# Midas para Polymarket: dispara pmidas.service cada 15 minutos. Ver pmidas.service.
+# Otro intervalo: cambia OnCalendar (por ejemplo *:0/30 = cada 30 minutos).
+# Si una corrida sigue en marcha, systemd no lanza otra (y pmidas tiene su propio candado).
+
+[Unit]
+Description=Midas para Polymarket cada 15 minutos
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=true
+RandomizedDelaySec=30
+Unit=pmidas.service
+
+[Install]
+WantedBy=timers.target

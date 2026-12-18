@@ -1,0 +1,40 @@
+{
+ "data": [
+  {
+   "timestamp": 1727222400,
+   "price": 0.003,
+   "resolution_seconds": 10800
+  },
+  {
+   "timestamp": 1727265600,
+   "price": 0.0035,
+   "resolution_seconds": 10800
+  },
+  {
+   "timestamp": 1727308800,
+   "price": 0.0035,
+   "resolution_seconds": 10800
+  },
+  {
+   "timestamp": 1744977600,
+   "price": 0.0005,
+   "resolution_seconds": 10800
+  },
+  {
+   "timestamp": 1745020800,
+   "price": 0.0005,
+   "resolution_seconds": 10800
+  },
+  {
+   "timestamp": 1745031600,
+   "price": 0.0,
+   "resolution_seconds": 0
+  }
+ ],
+ "pagination": {
+  "limit": 10000,
+  "offset": 0,
+  "has_more": false,
+  "next_cursor": null
+ }
+}

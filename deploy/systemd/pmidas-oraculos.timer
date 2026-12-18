@@ -1,0 +1,14 @@
+# Midas para Polymarket: dispara pmidas-oraculos.service cada 6 horas. Ver pmidas-oraculos.service.
+# Otro intervalo: cambia OnCalendar (por ejemplo 0/3:20 = cada 3 horas, a los 20 minutos).
+
+[Unit]
+Description=Diario de oráculos de pmidas cada 6 horas
+
+[Timer]
+OnCalendar=0/6:20
+Persistent=true
+RandomizedDelaySec=120
+Unit=pmidas-oraculos.service
+
+[Install]
+WantedBy=timers.target
